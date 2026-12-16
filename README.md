@@ -14,6 +14,8 @@ A lightweight Python prototype using **OpenCV** and **PyAutoGUI** to scroll thro
 * **Hardcoded Thresholds:** The `calibrate()` step acts as a ready check before tracking starts rather than dynamically offsetting the `1.2` / `0.8` scroll thresholds.
 * **Lighting Sensitivity:** Because it relies on Haar Cascades and Otsu thresholding, consistent front lighting improves tracking stability.
 
+Press c to start tracking and q to quit.
+
 ## Usage
 
 ```bash
